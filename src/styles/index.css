@@ -1,0 +1,6 @@
+/* Import all styles */
+@import './globals.css';
+@import './components.css';
+@import './todo.css';
+@import './weather.css';
+@import './notifications.css';
